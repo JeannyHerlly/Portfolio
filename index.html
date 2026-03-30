@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Portfolio</title>
+
+<link rel="stylesheet" href="style.css"/>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+
+<body>
+
+<nav class="navbar">
+<div class="navbar__container">
+
+<a href="/" id="navbar__logo">Website</a>
+
+<div class="navbar__toggle" id="mobile-menu">
+<span class="bar"></span>
+<span class="bar"></span>
+<span class="bar"></span>
+</div>
+
+<ul class="navbar__menu">
+<li class="navbar__item">
+<a href="#main" class="navbar__links">Home</a>
+</li>
+
+<li class="navbar__item">
+<a href="#about" class="navbar__links">About</a>
+</li>
+
+<li class="navbar__item">
+<a href="#technical" class="navbar__links">Skills</a>
+</li>
+
+<li class="navbar__item">
+<a href="#certifications" class="navbar__links">Certifications</a>
+</li>
+
+<li class="navbar__item">
+<a href="#project" class="navbar__links">Projects</a>
+</li>
+
+<li class="navbar__btn">
+<a href="#contact" class="button">Contact me</a>
+</li>
+</ul>
+<script id="9wq4hx">
+document.addEventListener("click", function (event) {
+    const navbarMenu = document.querySelector(".navbar__menu");
+    const menuButton = document.querySelector(".navbar__toggle"); // your hamburger button
+
+    // If click is NOT inside menu or button → close menu
+    if (
+        !navbarMenu.contains(event.target) &&
+        !menuButton.contains(event.target)
+    ) {
+        navbarMenu.classList.remove("active");
+    }
+});
+</script>
+</div>
+</nav>
+
+<!-- Hero Section -->
+<section id="main" class="main">
+
+<div class="main__container">
+
+<div class="main__content">
+
+<p>Available for freelance work</p>
+
+<h1>Hello, i'm Jeanny Herlly Winata</h1>
+
+<h2>| Aspiring Data Scientist |</h2>
+
+<a href="https://mail.google.com/mail/?view=cm&fs=1&to=jeannywinata26@gmail.com&subject=CV%20Request&body=Hi%20Jeanny%2C%0A%0AI%20would%20like%20to%20request%20your%20CV.%0A%0AThank%20you.">
+  <button class="main__btn">→ Request CV</button>
+</a>
+</div>
+
+</div>
+
+</section>
+
+<!-- About Section -->
+<section id="about" class="about">
+<div class="about__bg">
+
+<div class="about__container">
+
+<h1>About me</h1>
+
+<p>
+As a data science student, I enjoy using data to uncover solutions to
+challenging problems. I'm particularly interested in transforming
+complicated information into insights that are both understandable and impactful.
+</p>
+
+<p>
+My goal is to use data science not just as a technical skill,
+but as a tool to solve meaningful real-world problems.
+</p>
+
+<hr>
+
+<div class="about__icons">
+<a href="#"><i class="fab fa-discord"></i> Discord</a>
+<a href="https://wa.me/6282280003535?text=Hi%20Jeanny%2C%20I%20came%20across%20your%20portfolio%20and%20would%20like%20to%20connect." target="_blank">
+  <i class="fab fa-whatsapp"></i> WhatsApp
+</a>
+<a href="https://mail.google.com/mail/?view=cm&fs=1&to=jeannywinata26@gmail.com&subject=Connection%20Request&body=Hi%20Jeanny%2C%0A%0AI%20would%20like%20to%20connect%20with%20you.">
+  <i class="fas fa-envelope"></i> Gmail Me
+</a>
+<a href="https://github.com/JeannyHerlly"><i class="fab fa-github"></i> Github</a>
+</div>
+</div>
+</div>
+
+</section>
+
+<!-- Technical Skills Section -->
+<section id="technical" class="technical">
+
+<div class="skills">
+<div class="foreground">
+<h1>Technical skills</h1>
+
+<div class="skills__container">
+
+<div class="skills__grid">
+
+<div class="skill">
+<i class="fab fa-python"></i>
+<span>Python</span>
+
+<div class="progress">
+<div class="progress__bar python"></div>
+</div>
+
+<span class="skill-percent">80%</span>
+</div>
+
+<div class="skill">
+<i class="fas fa-robot"></i>
+<span>Machine learning</span>
+
+<div class="progress">
+<div class="progress__bar ml"></div>
+</div>
+
+<span class="skill-percent">60%</span>
+</div>
+
+<div class="skill">
+<i class="fas fa-cogs"></i>
+<span>C++</span>
+
+<div class="progress">
+<div class="progress__bar cpp"></div>
+</div>
+
+<span class="skill-percent">60%</span>
+</div>
+
+<div class="skill">
+<i class="fas fa-brain"></i>
+<span>Deep learning</span>
+
+<div class="progress">
+<div class="progress__bar dl"></div>
+</div>
+
+<span class="skill-percent">65%</span>
+</div>
+
+<div class="skill">
+<i class="fas fa-database"></i>
+<span>SQL</span>
+
+<div class="progress">
+<div class="progress__bar sql"></div>
+</div>
+
+<span class="skill-percent">75%</span>
+</div>
+
+<div class="skill">
+<i class="fas fa-square-root-alt"></i>
+<span>Math and statistics</span>
+
+<div class="progress">
+<div class="progress__bar math"></div>
+</div>
+
+<span class="skill-percent">85%</span>
+</div>
+
+</div>
+</div>
+</div>
+</div>
+
+</section>
+
+<!-- Certifications -->
+<section id="certifications" class="certifications">
+
+<div class="certifications__container">
+
+<h1>Certifications</h1>
+
+<div class="cert-card">
+
+<h3>Data Science Bootcamp</h3>
+
+<i class="fa-solid fa-award cert-icon"></i>
+
+<p class="cert-id">
+<i class="fa-solid fa-circle-check"></i>
+certificate id : CERT-96045B03
+</p>
+
+<a href="https://kelas.work/bootcamp/verification" class="verify-btn">Verify Certificate</a>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- Project Portfolio -->
+<section id="project" class="project">
+<div class="projects">
+
+<h1 class="projects__title">Projects</h1>
+
+<div class="projects__grid">
+
+<div class="project__card">
+<img src="images/Rectangle 4.png">
+
+<h3>Sales Force Training</h3>
+
+<p>Determining whether or not a sales force training positively affect sales</p>
+
+<div class="tags">
+<span>Python</span>
+<span>Statistics</span>
+</div>
+
+<button>See more</button>
+</div>
+
+<div class="project__card">
+<img src="images/Rectangle 5.png">
+
+<h3>Housing Price</h3>
+
+<p>Determining factors affecting housing price with data analysis</p>
+
+<div class="tags">
+<span>Python</span>
+<span>Data visualization</span>
+<span>Statistics</span>
+</div>
+
+<button>See more</button>
+</div>
+
+<div class="project__card">
+<img src="images/Rectangle 6.png">
+
+<h3>House Price</h3>
+
+<p>Using regression to predict future house price</p>
+
+<div class="tags">
+<span>Python</span>
+<span>Machine learning</span>
+<span>Regression</span>
+</div>
+
+<button>See more</button>
+</div>
+
+<div class="project__card">
+<img src="images/Rectangle 8.png">
+
+<h3>Garbage Classification</h3>
+
+<p>A deep learning project using CNN and transfer learning classifying garbage</p>
+
+<div class="tags">
+<span>Deep learning</span>
+<span>Scikit learn</span>
+<span>Tensor flow</span>
+</div>
+
+<button>See more</button>
+</div>
+</div>
+</div>
+</section>
+
+<!-- Contact -->
+<section id="contact" class="contact">
+
+<div class="contact__container">
+
+<h1>Let's get in touch</h1>
+
+<div class="contact-info">
+<span><i class="fa fa-phone"></i> +(86)18668233068</span>
+<span><i class="fa fa-envelope"></i> jeannywinata26@gmail.com</span>
+</div>
+
+<div class="contact-socials">
+
+<div class="social-item">
+<i class="fab fa-discord"></i>
+<p>Discord</p>
+</div>
+
+<div class="social-item">
+<i class="fab fa-whatsapp"></i>
+<p>Whatsapp</p>
+</div>
+
+<div class="social-item">
+<i class="fa fa-envelope"></i>
+<p>Gmail</p>
+</div>
+
+<div class="social-item">
+<i class="fab fa-github"></i>
+<p>Github</p>
+</div>
+
+</div>
+
+<a href="https://mail.google.com/mail/?view=cm&fs=1&to=jeannywinata26@gmail.com&subject=CV%20Request&body=Hi%20Jeanny%2C%0A%0AI%20would%20like%20to%20request%20your%20CV.%0A%0AThank%20you.">
+  <button class="cv-btn">→ Request CV</button>
+</a>
+
+<p class="response-text">
+You can expect a response within 24 hours
+</p>
+
+</div>
+
+</section>
+
+<script src="app.js"></script>
+
+</body>
+</html>
